@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+numpy
+scipy
+soundfile
+pyworld
+requests
+# Linux + NVIDIA:  onnxruntime-gpu      Windows:  onnxruntime-directml
+onnxruntime-gpu; sys_platform != "win32"
+onnxruntime-directml; sys_platform == "win32"

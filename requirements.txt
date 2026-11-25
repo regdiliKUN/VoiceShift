@@ -1,0 +1,12 @@
+# desktop app
+PySide6_Essentials==6.12.0
+onnxruntime-directml==1.24.4
+pyworld==0.3.5
+scipy==1.18.1
+sounddevice==0.5.6
+soundfile==0.14.0
+requests==2.34.2
+# build / tooling (icon, tests, packaging)
+pillow==13.0.0
+onnx==1.23.2
+pyinstaller==6.22.3

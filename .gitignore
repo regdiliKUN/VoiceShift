@@ -1,0 +1,15 @@
+# environments & build output
+.venv/
+build/
+dist/
+release/
+__pycache__/
+*.pyc
+
+# user data, models and conversions (never commit)
+data/
+models/
+output/
+*.onnx
+*.pth
+*.log
