@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # VoiceShift 声变 · AI 变声器
 
 本地 GPU + 云端 GPU 混合算力的 Windows 变声器，原生桌面窗口（Qt），不是网页。
